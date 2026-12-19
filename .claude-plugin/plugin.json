@@ -1,13 +1,13 @@
 {
   "name": "tadween",
-  "version": "1.0.1",
-  "description": "Plan, draft, schedule and publish social media posts from Claude with Tadween, in any language.",
+  "version": "1.1.0",
+  "description": "Plan, draft, schedule and publish social media posts from Claude with Tidlly, in any language.",
   "author": {
     "name": "Xerk LLC",
-    "email": "support@tadween.app",
-    "url": "https://tadween.app"
+    "email": "usetidlly@gmail.com",
+    "url": "https://tidlly.com"
   },
-  "homepage": "https://tadween.app/claude",
+  "homepage": "https://tidlly.com/claude",
   "repository": "https://github.com/xerk/tadween-plugin",
   "license": "AGPL-3.0",
   "keywords": [
@@ -18,5 +18,5 @@
     "arabic",
     "content calendar"
   ],
-  "privacyPolicyUrl": "https://tadween.app/privacy"
+  "privacyPolicyUrl": "https://tidlly.com/privacy"
 }
