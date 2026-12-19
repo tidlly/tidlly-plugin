@@ -18,5 +18,8 @@
     "arabic",
     "content calendar"
   ],
-  "privacyPolicyUrl": "https://tidlly.com/privacy"
+  "privacyPolicyUrl": "https://tidlly.com/privacy",
+  "supportUrl": "https://tidlly.com/contact",
+  "documentationUrl": "https://tidlly.com/claude",
+  "termsOfServiceUrl": "https://tidlly.com/terms"
 }
