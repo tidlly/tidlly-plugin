@@ -1,7 +1,7 @@
 {
   "mcpServers": {
     "tadween": {
-      "url": "https://studio.tadween.app/mcp-oauth-dynamic"
+      "url": "https://app.tidlly.com/mcp-oauth-dynamic"
     }
   }
 }
